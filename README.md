@@ -6,7 +6,7 @@ Ela permite que administradores de TI ou usuários avançados criam um único in
 
 Funcionalidades principais
 
-Seleção de softwares: adicione qualquer instalador .exe ou .msi e configure parâmetros de instalação silenciosa.
+Seleção de softwares: adicione qualquer instalador .exe e configure parâmetros de instalação silenciosa.
 
 Ordem de instalação: arraste os softwares na lista para definir a sequência de instalação.
 
