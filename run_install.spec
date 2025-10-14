@@ -2,10 +2,10 @@
 
 
 a = Analysis(
-    ['C:\\Users\\User\\AppData\\Local\\Temp\\tmpjw5fnay5\\run_install.py'],
+    ['C:\\Users\\User\\AppData\\Local\\Temp\\tmp8mqz2vq7\\run_install.py'],
     pathex=[],
     binaries=[],
-    datas=[('D:/downloads/GOG_Galaxy_2.0.exe', '.'), ('D:/downloads/vlc-3.0.16-win64.exe', '.'), ('D:/downloads/hwmonitor_1.55.exe', '.')],
+    datas=[('D:/downloads/vlc-3.0.16-win64.exe', '.'), ('D:/downloads/GOG_Galaxy_2.0.exe', '.'), ('D:/downloads/hwmonitor_1.55.exe', '.')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
