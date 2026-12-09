@@ -1,2 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Keep generated/build output out of GitHub language stats
+build/** linguist-generated
+dist/** linguist-generated
+__pycache__/** linguist-generated
+*.spec linguist-generated
+*.html linguist-generated
